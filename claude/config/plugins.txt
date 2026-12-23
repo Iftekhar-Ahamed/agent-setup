@@ -1,0 +1,17 @@
+# One plugin per line: name@marketplace  GitHub-repo-of-the-marketplace
+
+superpowers@claude-plugins-official           anthropics/claude-plugins-official
+context7@claude-plugins-official              anthropics/claude-plugins-official
+postman@claude-plugins-official               anthropics/claude-plugins-official
+claude-md-management@claude-plugins-official  anthropics/claude-plugins-official
+
+dotnet@dotnet-agent-skills                    dotnet/skills
+dotnet-test@dotnet-agent-skills               dotnet/skills
+dotnet-aspnetcore@dotnet-agent-skills         dotnet/skills
+dotnet-data@dotnet-agent-skills               dotnet/skills
+
+ponytail@ponytail                             DietrichGebert/ponytail
+
+# These two also need the plannotator program, which step 05 installs first.
+plannotator@plannotator                       backnotprop/plannotator
+plannotator-run@plannotator                   backnotprop/plannotator

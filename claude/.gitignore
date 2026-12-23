@@ -1,0 +1,13 @@
+# Never commit credentials, history or machine-only settings
+.credentials.json
+.claude.json
+.claude/
+.env*
+*.pem
+*.key
+history.jsonl
+projects/
+setup-backups/
+settings.local.json
+*.bak
+*.log
