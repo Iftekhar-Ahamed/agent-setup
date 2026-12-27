@@ -4,6 +4,7 @@ superpowers@claude-plugins-official           anthropics/claude-plugins-official
 context7@claude-plugins-official              anthropics/claude-plugins-official
 postman@claude-plugins-official               anthropics/claude-plugins-official
 claude-md-management@claude-plugins-official  anthropics/claude-plugins-official
+mattpocock-skills@claude-plugins-official     anthropics/claude-plugins-official
 
 dotnet@dotnet-agent-skills                    dotnet/skills
 dotnet-test@dotnet-agent-skills               dotnet/skills
